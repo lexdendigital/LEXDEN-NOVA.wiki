@@ -1,96 +1,50 @@
 # LEXDEN NOVA
 
-> The official technical, operational, deployment, integration, and maintenance documentation for LEXDEN NOVA.
+Welcome to the official LEXDEN NOVA Wiki.
 
-**Website:** https://nova.lexden.co  
-**Repository:** https://github.com/lexdendigital/LEXDEN-NOVA
+LEXDEN NOVA is a digital commerce and AI platform developed by LEXDEN DIGITAL.
 
----
+## Main Documentation
 
-## 🚀 What is LEXDEN NOVA?
+- [Project Overview](Project-Overview)
+- [System Architecture](System-Architecture)
+- [Installation and Setup](Installation-and-Setup)
+- [Environment Variables](Environment-Variables)
+- [Development Guide](Development-Guide)
+- [Frontend](Frontend)
+- [Backend and APIs](Backend-and-APIs)
+- [Database](Database)
+- [Authentication](Authentication)
+- [Products](Products)
+- [Orders](Orders)
+- [Payments](Payments)
+- [Paystack Integration](Paystack-Integration)
+- [CJ Dropshipping](CJ-Dropshipping)
+- [Nova AI](Nova-AI)
+- [AI API Integration](AI-API-Integration)
+- [Admin Portal](Admin-Portal)
+- [Content Management](Content-Management)
+- [Store Management](Store-Management)
+- [Firebase](Firebase)
+- [Cloudinary](Cloudinary)
+- [Brevo](Brevo)
+- [Make Automation](Make-Automation)
+- [Vercel Deployment](Vercel-Deployment)
+- [Deployment Guide](Deployment-Guide)
+- [Troubleshooting](Troubleshooting)
+- [Security](Security)
+- [Backup and Recovery](Backup-and-Recovery)
+- [Changelog](Changelog)
 
-LEXDEN NOVA is the digital commerce and AI platform developed by **LEXDEN DIGITAL**.
+## Official Website
 
-The platform combines:
+https://nova.lexden.co
 
-- 🛍️ Digital commerce
-- 📦 Physical product commerce
-- 🤖 Nova AI
-- 💳 Paystack payments
-- 🚚 Supplier and dropshipping integrations
-- 👤 Customer accounts
-- 🛠️ Administrative management
-- 📧 Email communication
-- ☁️ Cloud-based media and application services
-- 🔎 Search, recommendations, and product discovery
+## Repository
 
-NOVA is designed to provide a modern, mobile-first experience while supporting the operational systems required to run the platform.
+https://github.com/lexdendigital/LEXDEN-NOVA
 
----
+## Documentation Rule
 
-## 🎯 Main Objectives
-
-LEXDEN NOVA is designed to:
-
-1. Provide customers with a modern online shopping experience.
-2. Support both digital and physical products.
-3. Process payments securely through supported payment providers.
-4. Provide AI-assisted product discovery and customer assistance.
-5. Allow administrators to manage products, content, orders, and platform settings.
-6. Support supplier and dropshipping workflows.
-7. Provide reliable deployment and cloud integrations.
-8. Maintain a scalable foundation for future platform expansion.
-
----
-
-## 🧩 Core Systems
-
-The NOVA platform may interact with several external services.
-
-| System | Purpose |
-|---|---|
-| Vercel | Application deployment and hosting |
-| GitHub | Source-code management |
-| Paystack | Payment processing and transaction verification |
-| CJ Dropshipping | Physical product sourcing and fulfillment |
-| Firebase | Application data and authentication services where configured |
-| Cloudinary | Image and media hosting where configured |
-| Brevo | Email communication and marketing |
-| Nova AI | AI-powered customer and administrative assistance |
-| Make | Workflow automation where configured |
-
-> Configuration can change as the platform develops. Always verify the current repository and environment configuration before changing production systems.
-
----
-
-## 🏗️ Platform Architecture
-
-At a high level, the platform follows this flow:
-
-```text
-CUSTOMER
-   │
-   ▼
-LEXDEN NOVA WEBSITE
-   │
-   ├── Product Catalogue
-   ├── Customer Account
-   ├── Shopping / Order Flow
-   ├── Nova AI
-   └── Admin Portal
-          │
-          ▼
-     BACKEND / APIs
-          │
-     ┌────┼─────────────┐
-     ▼    ▼             ▼
- Paystack Firebase   Other Services
-     │
-     ▼
-Payment Verification
-     │
-     ▼
-Order Processing
-     │
-     ▼
-Supplier / Fulfillment
+This Wiki must always reflect the current implementation of LEXDEN NOVA.
+Never publish passwords, API secrets, private keys, access tokens, or other confidential credentials.
