@@ -1,92 +1,36 @@
 # Project Overview
 
-## Introduction
+## What is LEXDEN NOVA?
 
 LEXDEN NOVA is a digital commerce and AI platform developed by LEXDEN DIGITAL.
 
-The project is designed to provide customers with access to products, services, AI-assisted discovery, account functionality, payments, order processing, and administrative tools.
+The platform is designed to support product discovery, customer accounts, payments, orders, AI assistance, administration, and external service integrations.
 
----
+## Main Goals
 
-## Core Areas
+- Provide a modern customer shopping experience.
+- Support digital and physical products.
+- Provide secure payment processing.
+- Provide AI-assisted product discovery and support.
+- Provide administrative management tools.
+- Support supplier and fulfillment workflows.
+- Support scalable cloud deployment.
+
+## Main Platform Areas
 
 ### Customer Experience
-
-Customers can interact with the platform through the public NOVA website.
-
-Typical customer functions include:
-
-- Browsing products
-- Searching the catalogue
-- Viewing product details
-- Receiving AI assistance
-- Managing an account
-- Adding products to a shopping workflow
-- Completing supported payment flows
-- Receiving order-related communication
-
----
+Product browsing, search, product details, account features, checkout, payments, orders, and AI assistance.
 
 ### Administration
+Product management, content management, order management, configuration, and operational tools.
 
-The administrative side of NOVA is responsible for managing platform operations.
-
-Depending on the current implementation, administrators may manage:
-
-- Products
-- Categories
-- Product images
-- Product videos
-- Prices
-- Sale prices
-- Product descriptions
-- External purchase links
-- Homepage content
-- Navigation
-- Footer information
-- Contact information
-- Social links
-- SEO information
-- Orders
-- Customer-related operational data
-- AI configuration
-
----
-
-## Main Integrations
-
-NOVA may use external services for:
-
-- Hosting
-- Payments
-- Authentication
-- Database services
-- AI services
-- Media hosting
-- Email delivery
-- Automation
-- Supplier fulfillment
-
-The exact services enabled in production must be verified against the current project configuration.
-
----
-
-## Repository
-
-The main source repository is:
-
-https://github.com/lexdendigital/LEXDEN-NOVA
-
----
+### Integrations
+Payment services, database services, AI services, media services, email services, automation services, deployment services, and supplier services.
 
 ## Production Website
 
 https://nova.lexden.co
 
----
+## Repository
 
-## Development Principle
-
-Changes should be tested before being deployed to production.
-
-Security-sensitive values must never be committed to the repository or published inside this Wiki.
+https://github.com/lexdendigital/LEXDEN-NOVA
